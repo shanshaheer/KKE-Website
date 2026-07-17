@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 320" role="img" aria-label="K.K.E & Sons Banana Merchant">
+  <defs>
+    <linearGradient id="greenBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6CAB3D"/>
+      <stop offset="100%" stop-color="#5A9432"/>
+    </linearGradient>
+  </defs>
+  <!-- Circular arcs -->
+  <circle cx="140" cy="110" r="92" fill="none" stroke="#6CAB3D" stroke-width="3.5" stroke-dasharray="200 90" stroke-linecap="round" transform="rotate(-40 140 110)"/>
+  <circle cx="140" cy="110" r="92" fill="none" stroke="#6CAB3D" stroke-width="3.5" stroke-dasharray="160 130" stroke-linecap="round" transform="rotate(120 140 110)"/>
+  <!-- Rounded rectangle emblem -->
+  <rect x="88" y="48" width="104" height="124" rx="18" fill="url(#greenBg)"/>
+  <!-- Monogram KE abstract -->
+  <g fill="#2F2A2A" transform="translate(140 110)">
+    <!-- K left stem -->
+    <rect x="-28" y="-38" width="12" height="76" rx="2"/>
+    <!-- K arms -->
+    <path d="M-16 -8 L8 -36 L20 -28 L-4 0 L22 36 L10 44 L-16 12 Z"/>
+    <!-- E right bar suggestion overlapping -->
+    <rect x="10" y="-38" width="18" height="10" rx="1"/>
+    <rect x="10" y="-8" width="14" height="10" rx="1"/>
+    <rect x="10" y="28" width="18" height="10" rx="1"/>
+  </g>
+  <!-- Company name -->
+  <text x="140" y="230" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="28" letter-spacing="2" fill="#2F2A2A">K.K.E &amp; SONS</text>
+  <!-- Tagline -->
+  <text x="140" y="262" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="500" font-size="14" letter-spacing="3.5" fill="#6CAB3D">BANANA MERCHANT</text>
+</svg>

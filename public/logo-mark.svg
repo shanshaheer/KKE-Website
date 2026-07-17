@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="K.K.E & Sons">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6CAB3D"/>
+      <stop offset="100%" stop-color="#558F2F"/>
+    </linearGradient>
+  </defs>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#6CAB3D" stroke-width="4" stroke-dasharray="180 80" stroke-linecap="round" transform="rotate(-35 100 100)"/>
+  <circle cx="100" cy="100" r="88" fill="none" stroke="#6CAB3D" stroke-width="4" stroke-dasharray="140 120" stroke-linecap="round" transform="rotate(130 100 100)"/>
+  <rect x="52" y="42" width="96" height="116" rx="16" fill="url(#g)"/>
+  <text x="100" y="118" text-anchor="middle" font-family="Arial Black, Arial, sans-serif" font-weight="800" font-size="42" fill="#2F2A2A" letter-spacing="-1">KE</text>
+</svg>
